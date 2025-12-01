@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lá Thư Tình Yêu</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ff69b4, #ffb6c1); /* Gradient màu hồng */
+            color: #8b0000; /* Màu đỏ hồng cho văn bản */
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            color: #ff1493; /* Màu hồng đậm */
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        input {
+            padding: 10px;
+            font-size: 1.2em;
+            border: 2px solid #ff69b4;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            width: 250px;
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1.2em;
+            background-color: #ff1493;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #c71585;
+        }
+        #letter {
+            display: none;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            font-size: 1.5em;
+            line-height: 1.6;
+        }
+        #error {
+            color: #dc143c;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌸 Lá Thư Bí Mật 🌸</h1>
+    <p>Nhập mật mã để mở lá thư yêu thương:</p>
+    <input type="password" id="password" placeholder="Mật mã...">
+    <button onclick="checkPassword()">Mở Thư</button>
+    <div id="error"></div>
+    <div id="letter">
+        <h2>Gửi em Cún iuu của anh 😚,</h2>
+        <p>Tháng 12 đến rồi em Cún nhỉiiiiiiii ❤️, mỗi lần đến tháng 12 không khí lại ảm đạm, bình yên hơn đôi chút so với những ngày tháng nhộn nhịp đầu năm. Và anh mong tháng 12 của Cún cũng giống như vậy, ngập tràn sự yêu thương và anh mong mọi điều dễ thương sẽ luôn đến bên emm. Và anh muốn nói với Cún một lời xin lỗi chân thành nhất. Dạo này anh bận nhiều thứ quáaaa, đến mức anh không dành thời gian được cho em Cún nhiều như trước 😭. Anh biết điều đó khiến Cún chạnh lòng, và anh cảm thấy rất có lỗi với em Cún. Không phải anh quên Cún rồiii hay anh tạo khoảng cách với Cún đâuuu 🥺, là vì dạo gần đây anh bị cuốn đi bởi thời gian giải trí không lành mạnh mà không để ý thời gian đã trôi qua rất nhiều 😢. Anh cảm ơn em Cún vì đã luôn kiên nhẫn với anh, vẫn trao cho anh một tình yêu chân thành, sự quan tâm chu đáo dù đôi lúc anh còn vùng về. Anh trân trọng em Cún nhiều lắm. Anh sẽ cố gắng sắp xếp lại thời gian, giải trí lành mạnh để dành cho em Cún thêm thời giann, để luôn có mặt khi em Cún cần anhhh. Anh mong bé Heo Say Hi 🐖 sẽ thay anh bên cạnh em Cún, để mỗi khi nhìn vào bé Heo Say Hi 🐖 em Cún sẽ thấy hình bóng của anh Pha nhắc nhở em Cún đi ngủ nhớ bỏ máy xa giường, sáng sớm thức dậy nhớ ún nước ấm, ra ngoài nhớ che mũi, che cổ. Và thay anhh làm bao cát để em Cún mỗi lần giận anh Pha hay bức xúc chuyện gì ngoài kiaaa thì hãy xãaaa hết vào bé Heo Say Hi 🐖 🐽 em Cún hiiii 😘 <3</p>
+        <p>💖💖💖</p>
+    </div>
+
+    <script>
+        function checkPassword() {
+            const password = document.getElementById('password').value;
+            const letter = document.getElementById('letter');
+            const error = document.getElementById('error');
+            
+            if (password === 'heosayhi') {
+                letter.style.display = 'block';
+                error.textContent = '';
+            } else {
+                letter.style.display = 'none';
+                error.textContent = 'Mật mã sai rồi! Thử lại nhé 😘';
+            }
+        }
+    </script>
+</body>
+</html>
